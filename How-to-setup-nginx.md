@@ -1,0 +1,1 @@
+https://weblabo.oscasierra.net/nginx-centos7-install/
